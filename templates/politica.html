@@ -1,31 +1,894 @@
 {% extends 'base.html' %}
 
-{% block title %}Política de Privacidade - Botânica Grama{% endblock %}
+{% block title %}Política de Privacidade - JP Botânica{% endblock %}
 
 {% block content %}
-<section class="section-spacing">
+<!-- Hero Section -->
+<section class="hero-politica">
+    <div class="hero-politica-container">
+        <div class="hero-politica-content">
+            <h1 class="hero-politica-title">Política de Privacidade</h1>
+            <p class="hero-politica-subtitle">Transparência e segurança no tratamento dos seus dados</p>
+            <div class="politica-info">
+                <div class="info-item">
+                    <i class="fas fa-shield-alt"></i>
+                    <span>Seus dados protegidos</span>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-lock"></i>
+                    <span>Segurança garantida</span>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-user-check"></i>
+                    <span>Transparência total</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-politica-visual">
+            <div class="visual-card card-1">
+                <i class="fas fa-database"></i>
+                <span>Dados</span>
+            </div>
+            <div class="visual-card card-2">
+                <i class="fas fa-user-shield"></i>
+                <span>Privacidade</span>
+            </div>
+            <div class="visual-card card-3">
+                <i class="fas fa-gavel"></i>
+                <span>LGPD</span>
+            </div>
+        </div>
+    </div>
+    <div class="wave-transition-politica"></div>
+</section>
+
+<!-- Conteúdo da Política -->
+<section class="politica-conteudo">
     <div class="container">
-        <h1 class="section-title">Política de Privacidade</h1>
+        <div class="politica-grid">
+            <div class="politica-lateral">
+                <div class="indice-politica">
+                    <h3>Índice</h3>
+                    <nav class="nav-indice">
+                        <a href="#coleta" class="nav-indice-item active">
+                            <i class="fas fa-collection"></i>
+                            Coleta de Dados
+                        </a>
+                        <a href="#uso" class="nav-indice-item">
+                            <i class="fas fa-chart-line"></i>
+                            Uso das Informações
+                        </a>
+                        <a href="#protecao" class="nav-indice-item">
+                            <i class="fas fa-shield-alt"></i>
+                            Proteção de Dados
+                        </a>
+                        <a href="#direitos" class="nav-indice-item">
+                            <i class="fas fa-user-check"></i>
+                            Seus Direitos
+                        </a>
+                        <a href="#contato" class="nav-indice-item">
+                            <i class="fas fa-envelope"></i>
+                            Contato
+                        </a>
+                    </nav>
+                </div>
 
-        <div class="card">
-            <h2 class="text-primary">1. Coleta de Informações</h2>
-            <p class="text-light">Coletamos informações quando você preenche formulários em nosso site ou entra em
-                contato conosco.</p>
+                <div class="politica-resumo">
+                    <h4>Resumo Rápido</h4>
+                    <div class="resumo-item">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Coletamos apenas dados necessários</span>
+                    </div>
+                    <div class="resumo-item">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Não vendemos seus dados</span>
+                    </div>
+                    <div class="resumo-item">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Proteção conforme LGPD</span>
+                    </div>
+                </div>
+            </div>
 
-            <h2 class="text-primary">2. Uso das Informações</h2>
-            <p class="text-light">Utilizamos suas informações para:</p>
-            <ul class="text-light">
-                <li>Processar orçamentos e pedidos</li>
-                <li>Enviar atualizações sobre nossos serviços</li>
-                <li>Melhorar nossa experiência do usuário</li>
-            </ul>
+            <div class="politica-principal">
+                <!-- Seção 1 -->
+                <article id="coleta" class="politica-secao">
+                    <div class="secao-header">
+                        <div class="secao-icon">
+                            <i class="fas fa-collection"></i>
+                        </div>
+                        <div>
+                            <h2>1. Coleta de Informações</h2>
+                            <p class="secao-descricao">Como e quais dados coletamos</p>
+                        </div>
+                    </div>
+                    <div class="secao-conteudo">
+                        <p>Coletamos informações quando você preenche formulários em nosso site, entra em contato
+                            conosco ou utiliza nossos serviços. Nos comprometemos a coletar apenas dados necessários e
+                            relevantes para prestar nossos serviços.</p>
 
-            <h2 class="text-primary">3. Proteção de Dados</h2>
-            <p class="text-light">Implementamos medidas de segurança para proteger suas informações pessoais.</p>
+                        <div class="dados-lista">
+                            <div class="dado-item">
+                                <i class="fas fa-user"></i>
+                                <div>
+                                    <strong>Dados Pessoais</strong>
+                                    <span>Nome, e-mail, telefone</span>
+                                </div>
+                            </div>
+                            <div class="dado-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <div>
+                                    <strong>Informações de Localização</strong>
+                                    <span>Endereço para orçamentos</span>
+                                </div>
+                            </div>
+                            <div class="dado-item">
+                                <i class="fas fa-desktop"></i>
+                                <div>
+                                    <strong>Dados Técnicos</strong>
+                                    <span>IP, navegador, dispositivo</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
 
-            <h2 class="text-primary">4. Contato</h2>
-            <p class="text-light">Para questões sobre privacidade, entre em contato: md.manaus@gmail.com</p>
+                <!-- Seção 2 -->
+                <article id="uso" class="politica-secao">
+                    <div class="secao-header">
+                        <div class="secao-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <div>
+                            <h2>2. Uso das Informações</h2>
+                            <p class="secao-descricao">Finalidade do uso dos dados coletados</p>
+                        </div>
+                    </div>
+                    <div class="secao-conteudo">
+                        <p>Utilizamos suas informações exclusivamente para:</p>
+
+                        <div class="uso-grid">
+                            <div class="uso-card">
+                                <i class="fas fa-calculator"></i>
+                                <h4>Processar Orçamentos</h4>
+                                <p>Cálculo e envio de propostas personalizadas</p>
+                            </div>
+                            <div class="uso-card">
+                                <i class="fas fa-headset"></i>
+                                <h4>Atendimento ao Cliente</h4>
+                                <p>Suporte e esclarecimento de dúvidas</p>
+                            </div>
+                            <div class="uso-card">
+                                <i class="fas fa-bell"></i>
+                                <h4>Comunicações</h4>
+                                <p>Atualizações sobre serviços e promoções</p>
+                            </div>
+                            <div class="uso-card">
+                                <i class="fas fa-chart-bar"></i>
+                                <h4>Melhorias</h4>
+                                <p>Otimização da experiência do usuário</p>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Seção 3 -->
+                <article id="protecao" class="politica-secao">
+                    <div class="secao-header">
+                        <div class="secao-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <div>
+                            <h2>3. Proteção de Dados</h2>
+                            <p class="secao-descricao">Como protegemos suas informações</p>
+                        </div>
+                    </div>
+                    <div class="secao-conteudo">
+                        <p>Implementamos medidas de segurança técnicas e organizacionais para proteger suas informações
+                            pessoais contra acesso não autorizado, alteração, divulgação ou destruição.</p>
+
+                        <div class="protecao-lista">
+                            <div class="protecao-item">
+                                <i class="fas fa-lock"></i>
+                                <div>
+                                    <strong>Criptografia SSL</strong>
+                                    <p>Dados transmitidos de forma segura</p>
+                                </div>
+                            </div>
+                            <div class="protecao-item">
+                                <i class="fas fa-server"></i>
+                                <div>
+                                    <strong>Armazenamento Seguro</strong>
+                                    <p>Servidores protegidos e monitorados</p>
+                                </div>
+                            </div>
+                            <div class="protecao-item">
+                                <i class="fas fa-user-lock"></i>
+                                <div>
+                                    <strong>Acesso Restrito</strong>
+                                    <p>Apenas pessoal autorizado</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Seção 4 -->
+                <article id="direitos" class="politica-secao">
+                    <div class="secao-header">
+                        <div class="secao-icon">
+                            <i class="fas fa-user-check"></i>
+                        </div>
+                        <div>
+                            <h2>4. Seus Direitos</h2>
+                            <p class="secao-descricao">Direitos do titular de dados conforme LGPD</p>
+                        </div>
+                    </div>
+                    <div class="secao-conteudo">
+                        <p>De acordo com a Lei Geral de Proteção de Dados (LGPD), você tem direito a:</p>
+
+                        <div class="direitos-lista">
+                            <div class="direito-item">
+                                <span class="direito-numero">01</span>
+                                <div>
+                                    <strong>Acesso aos dados</strong>
+                                    <p>Solicitar cópia das informações que possuímos sobre você</p>
+                                </div>
+                            </div>
+                            <div class="direito-item">
+                                <span class="direito-numero">02</span>
+                                <div>
+                                    <strong>Correção</strong>
+                                    <p>Retificar dados incompletos ou desatualizados</p>
+                                </div>
+                            </div>
+                            <div class="direito-item">
+                                <span class="direito-numero">03</span>
+                                <div>
+                                    <strong>Exclusão</strong>
+                                    <p>Solicitar a eliminação de dados desnecessários</p>
+                                </div>
+                            </div>
+                            <div class="direito-item">
+                                <span class="direito-numero">04</span>
+                                <div>
+                                    <strong>Revogação de consentimento</strong>
+                                    <p>Cancelar autorizações fornecidas anteriormente</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Seção 5 -->
+                <article id="contato" class="politica-secao">
+                    <div class="secao-header">
+                        <div class="secao-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div>
+                            <h2>5. Contato</h2>
+                            <p class="secao-descricao">Canal de comunicação para privacidade</p>
+                        </div>
+                    </div>
+                    <div class="secao-conteudo">
+                        <p>Para questões relacionadas à privacidade, exercício de direitos ou esclarecimentos sobre esta
+                            política, entre em contato conosco:</p>
+
+                        <div class="contato-info">
+                            <div class="contato-item">
+                                <i class="fas fa-envelope"></i>
+                                <div>
+                                    <strong>E-mail</strong>
+                                    <p>jpbothanica@outlook.com</p>
+                                </div>
+                            </div>
+                            <div class="contato-item">
+                                <i class="fas fa-phone"></i>
+                                <div>
+                                    <strong>Telefone</strong>
+                                    <p>(92) 9954-8954</p>
+                                </div>
+                            </div>
+                            <div class="contato-item">
+                                <i class="fas fa-clock"></i>
+                                <div>
+                                    <strong>Horário de Atendimento</strong>
+                                    <p>Segunda a Sexta, 8h às 18h</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+            </div>
         </div>
     </div>
 </section>
+
+<!-- CTA Final -->
+<section class="cta-politica">
+    <div class="container">
+        <div class="cta-politica-content">
+            <h2>Dúvidas sobre Privacidade?</h2>
+            <p>Nossa equipe está disponível para esclarecer qualquer questão sobre proteção de dados</p>
+            <div class="cta-politica-buttons">
+                <a href="mailto:jpbothanica@outlook.com" class="btn-primary-politica">
+                    <i class="fas fa-envelope"></i>
+                    Enviar E-mail
+                </a>
+                <a href="https://wa.me/559299548954" class="btn-secondary-politica">
+                    <i class="fab fa-whatsapp"></i>
+                    WhatsApp
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<style>
+    /* Variáveis de cores */
+    :root {
+        --verde-escuro: #2c7b42;
+        --verde-claro: #3a9e5a;
+        --verde-brilhante: #6fed97;
+        --verde-suave: #e8f5e9;
+        --branco: #ffffff;
+        --cinza-claro: #f8fdf8;
+        --texto: #1a3312;
+        --texto-cinza: #666;
+    }
+
+    /* Hero Política */
+    .hero-politica {
+        background: linear-gradient(135deg, var(--verde-escuro) 0%, var(--verde-claro) 100%);
+        color: var(--branco);
+        padding: 120px 0 100px;
+        position: relative;
+        overflow: hidden;
+    }
+
+    .hero-politica-container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 2rem;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 8rem;
+        align-items: center;
+    }
+
+    .hero-politica-title {
+        font-size: 3.5rem;
+        font-weight: 700;
+        margin-bottom: 1rem;
+        line-height: 1.1;
+    }
+
+    .hero-politica-subtitle {
+        font-size: 1.3rem;
+        opacity: 0.9;
+        margin-bottom: 3rem;
+        font-weight: 300;
+    }
+
+    .politica-info {
+        display: flex;
+        gap: 2rem;
+    }
+
+    .info-item {
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+        font-size: 0.9rem;
+        opacity: 0.9;
+    }
+
+    .info-item i {
+        color: var(--verde-brilhante);
+    }
+
+    .hero-politica-visual {
+        position: relative;
+        height: 300px;
+    }
+
+    .visual-card {
+        position: absolute;
+        background: rgba(255, 255, 255, 0.1);
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        border-radius: 20px;
+        padding: 1.5rem;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 0.5rem;
+        animation: float 6s ease-in-out infinite;
+    }
+
+    .visual-card i {
+        font-size: 2rem;
+        color: var(--verde-brilhante);
+    }
+
+    .visual-card span {
+        font-size: 0.9rem;
+        font-weight: 500;
+    }
+
+    .card-1 {
+        top: 20px;
+        left: 20px;
+        animation-delay: 0s;
+    }
+
+    .card-2 {
+        top: 100px;
+        right: 40px;
+        animation-delay: 2s;
+    }
+
+    .card-3 {
+        bottom: 30px;
+        left: 50%;
+        transform: translateX(-50%);
+        animation-delay: 4s;
+    }
+
+    @keyframes float {
+
+        0%,
+        100% {
+            transform: translateY(0) translateX(-50%);
+        }
+
+        50% {
+            transform: translateY(-20px) translateX(-50%);
+        }
+    }
+
+    .wave-transition-politica {
+        position: absolute;
+        bottom: -10px;
+        left: 0;
+        width: 100%;
+        height: 100px;
+        background: var(--cinza-claro);
+        clip-path: path('M0,60 C150,30 350,80 600,40 S1000,20 1200,60 L1200,100 L0,100 Z');
+    }
+
+    /* Conteúdo Principal */
+    .politica-conteudo {
+        padding: 80px 0;
+        background: var(--cinza-claro);
+    }
+
+    .politica-grid {
+        display: grid;
+        grid-template-columns: 300px 1fr;
+        gap: 3rem;
+    }
+
+    /* Lateral */
+    .politica-lateral {
+        position: sticky;
+        top: 100px;
+        height: fit-content;
+    }
+
+    .indice-politica {
+        background: var(--branco);
+        border-radius: 20px;
+        padding: 2rem;
+        box-shadow: 0 10px 30px rgba(44, 123, 66, 0.1);
+        margin-bottom: 2rem;
+    }
+
+    .indice-politica h3 {
+        color: var(--verde-escuro);
+        margin-bottom: 1.5rem;
+        font-weight: 600;
+    }
+
+    .nav-indice {
+        display: flex;
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+
+    .nav-indice-item {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+        padding: 1rem;
+        border-radius: 10px;
+        text-decoration: none;
+        color: var(--texto-cinza);
+        transition: all 0.3s ease;
+    }
+
+    .nav-indice-item:hover,
+    .nav-indice-item.active {
+        background: var(--verde-suave);
+        color: var(--verde-escuro);
+    }
+
+    .nav-indice-item i {
+        width: 20px;
+        text-align: center;
+    }
+
+    .politica-resumo {
+        background: var(--branco);
+        border-radius: 20px;
+        padding: 2rem;
+        box-shadow: 0 10px 30px rgba(44, 123, 66, 0.1);
+    }
+
+    .politica-resumo h4 {
+        color: var(--verde-escuro);
+        margin-bottom: 1.5rem;
+        font-weight: 600;
+    }
+
+    .resumo-item {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+        margin-bottom: 1rem;
+        color: var(--texto-cinza);
+    }
+
+    .resumo-item i {
+        color: var(--verde-claro);
+    }
+
+    /* Conteúdo Principal */
+    .politica-principal {
+        background: var(--branco);
+        border-radius: 20px;
+        padding: 3rem;
+        box-shadow: 0 10px 30px rgba(44, 123, 66, 0.1);
+    }
+
+    .politica-secao {
+        margin-bottom: 4rem;
+        padding-bottom: 3rem;
+        border-bottom: 1px solid var(--verde-suave);
+    }
+
+    .politica-secao:last-child {
+        margin-bottom: 0;
+        border-bottom: none;
+    }
+
+    .secao-header {
+        display: flex;
+        align-items: flex-start;
+        gap: 1.5rem;
+        margin-bottom: 2rem;
+    }
+
+    .secao-icon {
+        width: 70px;
+        height: 70px;
+        background: linear-gradient(135deg, var(--verde-claro), var(--verde-escuro));
+        border-radius: 15px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: var(--branco);
+        font-size: 1.5rem;
+        flex-shrink: 0;
+    }
+
+    .secao-header h2 {
+        color: var(--verde-escuro);
+        font-size: 2rem;
+        margin-bottom: 0.5rem;
+        font-weight: 600;
+    }
+
+    .secao-descricao {
+        color: var(--texto-cinza);
+        font-size: 1.1rem;
+    }
+
+    .secao-conteudo p {
+        color: var(--texto-cinza);
+        line-height: 1.7;
+        margin-bottom: 2rem;
+        font-size: 1.05rem;
+    }
+
+    /* Listas e Grids */
+    .dados-lista,
+    .protecao-lista,
+    .contato-info {
+        display: flex;
+        flex-direction: column;
+        gap: 1.5rem;
+    }
+
+    .dado-item,
+    .protecao-item,
+    .contato-item {
+        display: flex;
+        align-items: center;
+        gap: 1.5rem;
+        padding: 1.5rem;
+        background: var(--cinza-claro);
+        border-radius: 15px;
+        border-left: 4px solid var(--verde-claro);
+    }
+
+    .dado-item i,
+    .protecao-item i,
+    .contato-item i {
+        font-size: 1.5rem;
+        color: var(--verde-claro);
+        width: 40px;
+        text-align: center;
+    }
+
+    .dado-item strong,
+    .protecao-item strong,
+    .contato-item strong {
+        display: block;
+        color: var(--verde-escuro);
+        margin-bottom: 0.3rem;
+    }
+
+    .dado-item span,
+    .protecao-item p,
+    .contato-item p {
+        color: var(--texto-cinza);
+        font-size: 0.9rem;
+    }
+
+    .uso-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 1.5rem;
+        margin-top: 2rem;
+    }
+
+    .uso-card {
+        background: var(--cinza-claro);
+        padding: 2rem;
+        border-radius: 15px;
+        text-align: center;
+        transition: transform 0.3s ease;
+    }
+
+    .uso-card:hover {
+        transform: translateY(-5px);
+    }
+
+    .uso-card i {
+        font-size: 2.5rem;
+        color: var(--verde-claro);
+        margin-bottom: 1rem;
+    }
+
+    .uso-card h4 {
+        color: var(--verde-escuro);
+        margin-bottom: 1rem;
+        font-weight: 600;
+    }
+
+    .uso-card p {
+        color: var(--texto-cinza);
+        font-size: 0.9rem;
+        margin: 0;
+    }
+
+    .direitos-lista {
+        display: flex;
+        flex-direction: column;
+        gap: 1.5rem;
+    }
+
+    .direito-item {
+        display: flex;
+        align-items: flex-start;
+        gap: 1.5rem;
+        padding: 1.5rem;
+        background: var(--cinza-claro);
+        border-radius: 15px;
+    }
+
+    .direito-numero {
+        background: var(--verde-claro);
+        color: var(--branco);
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: 700;
+        flex-shrink: 0;
+    }
+
+    .direito-item strong {
+        display: block;
+        color: var(--verde-escuro);
+        margin-bottom: 0.5rem;
+    }
+
+    .direito-item p {
+        margin: 0;
+        color: var(--texto-cinza);
+    }
+
+    /* CTA Final */
+    .cta-politica {
+        background: linear-gradient(135deg, var(--verde-escuro), var(--verde-claro));
+        color: var(--branco);
+        padding: 80px 0;
+        text-align: center;
+    }
+
+    .cta-politica-content h2 {
+        font-size: 2.5rem;
+        margin-bottom: 1rem;
+        font-weight: 600;
+    }
+
+    .cta-politica-content p {
+        font-size: 1.2rem;
+        opacity: 0.9;
+        margin-bottom: 2rem;
+    }
+
+    .cta-politica-buttons {
+        display: flex;
+        gap: 1rem;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .btn-primary-politica {
+        background: var(--branco);
+        color: var(--verde-escuro);
+        padding: 15px 30px;
+        border-radius: 25px;
+        text-decoration: none;
+        font-weight: 600;
+        transition: all 0.3s ease;
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+    }
+
+    .btn-primary-politica:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 10px 25px rgba(255, 255, 255, 0.3);
+    }
+
+    .btn-secondary-politica {
+        background: transparent;
+        color: var(--branco);
+        padding: 15px 30px;
+        border-radius: 25px;
+        text-decoration: none;
+        font-weight: 600;
+        border: 2px solid var(--branco);
+        transition: all 0.3s ease;
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+    }
+
+    .btn-secondary-politica:hover {
+        background: var(--branco);
+        color: var(--verde-escuro);
+    }
+
+    /* Responsividade */
+    @media (max-width: 1024px) {
+        .politica-grid {
+            grid-template-columns: 1fr;
+        }
+
+        .politica-lateral {
+            position: static;
+        }
+    }
+
+    @media (max-width: 768px) {
+        .hero-politica-container {
+            grid-template-columns: 1fr;
+            text-align: center;
+        }
+
+        .hero-politica-title {
+            font-size: 2.5rem;
+        }
+
+        .politica-info {
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .politica-principal {
+            padding: 2rem;
+        }
+
+        .secao-header {
+            flex-direction: column;
+            text-align: center;
+        }
+
+        .secao-icon {
+            align-self: center;
+        }
+
+        .cta-politica-buttons {
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .btn-primary-politica,
+        .btn-secondary-politica {
+            width: 200px;
+        }
+    }
+</style>
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<script>
+    // Scroll suave para as seções
+    document.addEventListener('DOMContentLoaded', function () {
+        const navItems = document.querySelectorAll('.nav-indice-item');
+
+        navItems.forEach(item => {
+            item.addEventListener('click', function (e) {
+                e.preventDefault();
+
+                // Remove active de todos
+                navItems.forEach(i => i.classList.remove('active'));
+                // Adiciona active no clicado
+                this.classList.add('active');
+
+                const targetId = this.getAttribute('href');
+                const targetElement = document.querySelector(targetId);
+
+                if (targetElement) {
+                    const offsetTop = targetElement.offsetTop - 100;
+                    window.scrollTo({
+                        top: offsetTop,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // Ativa item do índice conforme scroll
+        window.addEventListener('scroll', function () {
+            const sections = document.querySelectorAll('.politica-secao');
+            const navItems = document.querySelectorAll('.nav-indice-item');
+
+            let current = '';
+
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop - 150;
+                if (window.scrollY >= sectionTop) {
+                    current = '#' + section.getAttribute('id');
+                }
+            });
+
+            navItems.forEach(item => {
+                item.classList.remove('active');
+                if (item.getAttribute('href') === current) {
+                    item.classList.add('active');
+                }
+            });
+        });
+    });
+</script>
 {% endblock %}
