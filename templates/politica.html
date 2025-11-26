@@ -39,7 +39,12 @@
             </div>
         </div>
     </div>
-    <div class="wave-transition-politica"></div>
+    <div class="wave-container">
+        <svg class="wave-transition" viewBox="0 0 1200 100" preserveAspectRatio="none">
+            <path d="M0,30 Q100,20 200,50 T400,55 T600,50 T800,50 T1000,50 T1200,50 L1200,100 L0,100 Z"
+                fill="var(--cinza-claro)" />
+        </svg>
+    </div>
 </section>
 
 <!-- Conteúdo da Política -->
@@ -448,15 +453,14 @@
         }
     }
 
-    .wave-transition-politica {
-        position: absolute;
-        bottom: -10px;
-        left: 0;
-        width: 100%;
-        height: 100px;
-        background: var(--cinza-claro);
-        clip-path: path('M0,60 C150,30 350,80 600,40 S1000,20 1200,60 L1200,100 L0,100 Z');
-    }
+    .wave-transition {
+    position: absolute;
+    bottom: -1px;
+    left: 0;
+    width: 100%;
+    height: 100px;
+    display: block;
+}
 
     /* Conteúdo Principal */
     .politica-conteudo {
