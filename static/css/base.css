@@ -122,6 +122,29 @@ body {
     width: 100%;
 }
 
+/* ===== NAV LINK ACTIVE STYLES ===== */
+.nav-links a.active {
+    color: #3a9e5a;
+    font-weight: 500;
+}
+
+.nav-links a.active::after {
+    content: '';
+    position: absolute;
+    width: 100% !important;
+    height: 2px;
+    bottom: 0;
+    left: 0;
+    background: linear-gradient(90deg, #3a9e5a, #8bc34a);
+    border-radius: 2px;
+    transform: none;
+}
+
+/* Remove o efeito hover quando está ativo */
+.nav-links a.active:hover::after {
+    width: 100% !important;
+}
+
 /* Menu Mobile */
 .menu-toggle {
     display: none;
@@ -771,7 +794,7 @@ footer {
     }
 }
 
-/* ===== RESPONSIVIDADE DA NAVEGAÇÃO (AGORA VEM DEPOIS DO FOOTER) ===== */
+/* ===== RESPONSIVIDADE DA NAVEGAÇÃO ===== */
 
 /* TABLET (768px - 1024px) */
 @media (max-width: 1024px) {
@@ -821,6 +844,17 @@ footer {
         width: 100%;
         border-bottom: 1px solid #f0f7f0;
         font-size: 1rem;
+    }
+
+    /* Ajuste para mobile do active state */
+    .nav-links a.active {
+        background: rgba(58, 158, 90, 0.05);
+        border-left: 3px solid #3a9e5a;
+        color: #3a9e5a;
+    }
+
+    .nav-links a.active::after {
+        display: none;
     }
 
     .logo-main {

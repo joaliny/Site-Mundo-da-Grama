@@ -83,6 +83,80 @@ document.addEventListener('DOMContentLoaded', function () {
         }
     }
 
+    // ===== NAVIGATION ACTIVE LINK FUNCTIONALITY =====
+    function setActiveNavLink() {
+        const navLinks = document.querySelectorAll('.nav-links a');
+        const currentPath = window.location.pathname;
+        const currentHash = window.location.hash;
+
+        // Remove active class from all links first
+        navLinks.forEach(link => {
+            link.classList.remove('active');
+        });
+
+        // Check each link to see if it should be active
+        navLinks.forEach(link => {
+            const linkHref = link.getAttribute('href');
+
+            // Case 1: Exact URL match (for pages like Política de Privacidade)
+            if (window.location.href === link.href) {
+                link.classList.add('active');
+                return;
+            }
+
+            // Case 2: Home page with anchors
+            if (linkHref.includes('/#') && currentPath === '/') {
+                const linkHash = linkHref.split('#')[1];
+
+                // If no hash in URL and this is the #inicio link
+                if (!currentHash && linkHash === 'inicio') {
+                    link.classList.add('active');
+                }
+                // If has hash and matches this link
+                else if (currentHash && currentHash === '#' + linkHash) {
+                    link.classList.add('active');
+                }
+            }
+
+            // Case 3: Other pages (Dicas, Sobre)
+            if ((linkHref.includes('/dicas/') && currentPath.includes('/dicas/')) ||
+                (linkHref.includes('/sobre/') && currentPath.includes('/sobre/'))) {
+                link.classList.add('active');
+            }
+        });
+    }
+
+    // Initialize active links
+    setActiveNavLink();
+
+    // Update active links when hash changes
+    window.addEventListener('hashchange', setActiveNavLink);
+
+    // Also update when scrolling to sections (optional enhancement)
+    function updateActiveOnScroll() {
+        const sections = document.querySelectorAll('section[id], div[id]');
+        const navLinks = document.querySelectorAll('.nav-links a[href*="#"]');
+        const scrollPos = window.scrollY + 100;
+
+        sections.forEach(section => {
+            const sectionTop = section.offsetTop;
+            const sectionHeight = section.offsetHeight;
+            const sectionId = section.getAttribute('id');
+
+            if (scrollPos >= sectionTop && scrollPos < sectionTop + sectionHeight) {
+                navLinks.forEach(link => {
+                    link.classList.remove('active');
+                    if (link.getAttribute('href').includes('#' + sectionId)) {
+                        link.classList.add('active');
+                    }
+                });
+            }
+        });
+    }
+
+    // Optional: Uncomment if you want active links to update while scrolling
+    // window.addEventListener('scroll', updateActiveOnScroll);
+
     // Trata cliques em links com âncoras
     document.addEventListener('click', function (e) {
         if (e.target.matches('a[href*="#"]') && !e.target.matches('a[href^="#"]')) {
@@ -92,6 +166,9 @@ document.addEventListener('DOMContentLoaded', function () {
             if (urlParts.length === 2 && window.location.pathname === urlParts[0]) {
                 e.preventDefault();
                 smoothScrollTo(urlParts[1]);
+
+                // Update active link after click
+                setTimeout(setActiveNavLink, 100);
             }
         }
     });
@@ -101,6 +178,8 @@ document.addEventListener('DOMContentLoaded', function () {
         const targetId = window.location.hash.substring(1);
         setTimeout(() => {
             smoothScrollTo(targetId);
+            // Update active link after scroll
+            setTimeout(setActiveNavLink, 200);
         }, 500);
     }
 
@@ -108,9 +187,15 @@ document.addEventListener('DOMContentLoaded', function () {
     const navLinksAll = document.querySelectorAll('.nav-links a');
     navLinksAll.forEach(link => {
         link.addEventListener('click', function () {
-            if (navLinks.classList.contains('active')) {
+            if (navLinks && navLinks.classList.contains('active')) {
                 navLinks.classList.remove('active');
             }
+
+            // Update active link immediately on click
+            setTimeout(setActiveNavLink, 50);
         });
     });
+
+    // Also update active links when page loads completely
+    window.addEventListener('load', setActiveNavLink);
 });
