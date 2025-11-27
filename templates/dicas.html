@@ -55,154 +55,126 @@
             <h2>Conhecimento que Transforma</h2>
             <p class="intro-desc">Descubra segredos e técnicas comprovadas que elevam sua jardinagem a outro nível</p>
             <div class="categorias-rapidas">
-                <span class="categoria-tag ativa">Todas</span>
-                <span class="categoria-tag">Gramas</span>
-                <span class="categoria-tag">Manutenção</span>
-                <span class="categoria-tag">Jardinagem</span>
-                <span class="categoria-tag">Preparação</span>
+                <button class="categoria-tag ativa" data-categoria="todas">Todas</button>
+                <button class="categoria-tag" data-categoria="gramas">Gramas</button>
+                <button class="categoria-tag" data-categoria="manutencao">Manutenção</button>
+                <button class="categoria-tag" data-categoria="jardinagem">Jardinagem</button>
+                <button class="categoria-tag" data-categoria="preparacao">Preparação</button>
             </div>
         </div>
     </div>
 </section>
 
-<!-- Grid de Dicas Moderno -->
-<section class="dicas-modernas">
+<section class="dicas-content">
     <div class="container">
-        <div class="dicas-grid-moderno">
-            <!-- Dica 1 -->
-            <article class="dica-card-moderno">
-                <div class="dica-imagem-container">
-                    <img src="{% static 'images/grama sendo irrigada.jpg' %}" alt="Regagem Ideal" class="dica-imagem">
+        <div class="dicas-grid">
+            <!-- Dica 1 - Gramas -->
+            <div class="dica-card" data-categorias="gramas preparacao">
+                <div class="dica-imagem">
+                    <img src="{% static 'images/4.jpg' %}" alt="Grama Esmeralda"
+                        onerror="this.style.display='none'; this.parentElement.innerHTML='<div style=\'width:100%;height:180px;background:#e8f5e8;border-radius:8px;display:flex;align-items:center;justify-content:center;color:#2c7b42;\'><i class=\'fas fa-seedling fa-2x\'></i></div>';">
+                </div>
+                <div class="dica-content">
                     <span class="dica-categoria">Gramas</span>
-                    <div class="dica-overlay">
-                        <a href="https://www.solgramas.com.br/irrigacao-da-grama" target="_blank"
-                            class="dica-saiba-mais">
-                            <i class="fas fa-arrow-right"></i>
-                        </a>
-                    </div>
-                </div>
-                <div class="dica-conteudo">
-                    <h3>Regagem Ideal para Grama Esmeralda</h3>
-                    <p>Aprenda a frequência e quantidade ideal de água para manter sua grama sempre verde e saudável
-                        durante todo o ano.</p>
+                    <h3>Como Plantar Grama Esmeralda</h3>
+                    <p>Aprenda o passo a passo para plantar grama esmeralda e ter um jardim perfeito. Desde a preparação
+                        do solo até os cuidados pós-plantio.</p>
                     <div class="dica-meta">
-                        <span class="dica-tempo"><i class="far fa-clock"></i> 5 min leitura</span>
-                        <span class="dica-dificuldade facil"><i class="fas fa-signal"></i> Fácil</span>
+                        <span class="dica-tempo">5 min leitura</span>
+                        <button class="dica-btn">Ler Mais</button>
                     </div>
                 </div>
-            </article>
+            </div>
 
-            <!-- Dica 2 -->
-            <article class="dica-card-moderno">
-                <div class="dica-imagem-container">
-                    <img src="{% static 'images/6.jpg' %}" alt="Adubação" class="dica-imagem">
+            <!-- Dica 2 - Manutenção -->
+            <div class="dica-card" data-categorias="manutencao">
+                <div class="dica-imagem">
+                    <img src="{% static 'images/8.jpg' %}" alt="Adubação"
+                        onerror="this.style.display='none'; this.parentElement.innerHTML='<div style=\'width:100%;height:180px;background:#e8f5e8;border-radius:8px;display:flex;align-items:center;justify-content:center;color:#2c7b42;\'><i class=\'fas fa-vial fa-2x\'></i></div>';">
+                </div>
+                <div class="dica-content">
                     <span class="dica-categoria">Manutenção</span>
-                    <div class="dica-overlay">
-                        <a href="https://forthjardim.com.br/blog/duvidas-sobre-adubacao/adubacao-no-outono-e-inverno"
-                            target="_blank" class="dica-saiba-mais">
-                            <i class="fas fa-arrow-right"></i>
-                        </a>
-                    </div>
-                </div>
-                <div class="dica-conteudo">
-                    <h3>Melhor Época para Adubação</h3>
-                    <p>Descubra os períodos ideais e nutrientes necessários para uma adubação eficiente e resultados
-                        surpreendentes.</p>
+                    <h3>Adubação Correta para Gramados</h3>
+                    <p>Descubra os melhores fertilizantes e a frequência ideal para adubar seu gramado e mantê-lo sempre
+                        verde e saudável.</p>
                     <div class="dica-meta">
-                        <span class="dica-tempo"><i class="far fa-clock"></i> 7 min leitura</span>
-                        <span class="dica-dificuldade medio"><i class="fas fa-signal"></i> Médio</span>
+                        <span class="dica-tempo">7 min leitura</span>
+                        <button class="dica-btn">Ler Mais</button>
                     </div>
                 </div>
-            </article>
+            </div>
 
-            <!-- Dica 3 -->
-            <article class="dica-card-moderno">
-                <div class="dica-imagem-container">
-                    <img src="{% static 'images/7.jpg' %}" alt="Pragas" class="dica-imagem">
+            <!-- Dica 3 - Jardinagem -->
+            <div class="dica-card" data-categorias="jardinagem manutencao">
+                <div class="dica-imagem">
+                    <img src="{% static 'images/pexels-hansmiddendorp-26827231.jpg' %}" alt="Adubação"
+                        onerror="this.style.display='none'; this.parentElement.innerHTML='<div style=\'width:100%;height:180px;background:#e8f5e8;border-radius:8px;display:flex;align-items:center;justify-content:center;color:#2c7b42;\'><i class=\'fas fa-vial fa-2x\'></i></div>';">
+                </div>
+                <div class="dica-content">
                     <span class="dica-categoria">Jardinagem</span>
-                    <div class="dica-overlay">
-                        <a href="https://learn.tearfund.org/pt-pt/resources/footsteps/footsteps-111-120/footsteps-115/natural-pest-management"
-                            target="_blank" class="dica-saiba-mais">
-                            <i class="fas fa-arrow-right"></i>
-                        </a>
-                    </div>
-                </div>
-                <div class="dica-conteudo">
-                    <h3>Controle Natural de Pragas</h3>
-                    <p>Métodos ecológicos e eficazes para controlar pragas sem prejudicar o meio ambiente ou sua saúde.
-                    </p>
+                    <h3>Como Eliminar Ervas Daninhas</h3>
+                    <p>Métodos eficazes para acabar com as ervas daninhas sem prejudicar sua grama. Técnicas naturais e
+                        produtos recomendados.</p>
                     <div class="dica-meta">
-                        <span class="dica-tempo"><i class="far fa-clock"></i> 6 min leitura</span>
-                        <span class="dica-dificuldade facil"><i class="fas fa-signal"></i> Fácil</span>
+                        <span class="dica-tempo">4 min leitura</span>
+                        <button class="dica-btn">Ler Mais</button>
                     </div>
                 </div>
-            </article>
+            </div>
 
-            <!-- Dica 4 -->
-            <article class="dica-card-moderno">
-                <div class="dica-imagem-container">
-                    <img src="{% static 'images/8.jpg' %}" alt="Podagem" class="dica-imagem">
-                    <span class="dica-categoria">Manutenção</span>
-                    <div class="dica-overlay">
-                        <a href="#" class="dica-saiba-mais">
-                            <i class="fas fa-arrow-right"></i>
-                        </a>
-                    </div>
+            <!-- Dica 4 - Preparação -->
+            <div class="dica-card" data-categorias="preparacao">
+                <div class="dica-imagem">
+                    <img src="{% static 'images/9.jpg' %}" alt="Adubação"
+                        onerror="this.style.display='none'; this.parentElement.innerHTML='<div style=\'width:100%;height:180px;background:#e8f5e8;border-radius:8px;display:flex;align-items:center;justify-content:center;color:#2c7b42;\'><i class=\'fas fa-vial fa-2x\'></i></div>';">
                 </div>
-                <div class="dica-conteudo">
-                    <h3>Técnicas de Podagem Correta</h3>
-                    <p>Como e quando podar suas plantas para um crescimento saudável, harmonioso e com floração
-                        abundante.</p>
-                    <div class="dica-meta">
-                        <span class="dica-tempo"><i class="far fa-clock"></i> 8 min leitura</span>
-                        <span class="dica-dificuldade medio"><i class="fas fa-signal"></i> Médio</span>
-                    </div>
-                </div>
-            </article>
-
-            <!-- Dica 5 -->
-            <article class="dica-card-moderno">
-                <div class="dica-imagem-container">
-                    <img src="{% static 'images/9.jpg' %}" alt="Solo" class="dica-imagem">
+                <div class="dica-content">
                     <span class="dica-categoria">Preparação</span>
-                    <div class="dica-overlay">
-                        <a href="#" class="dica-saiba-mais">
-                            <i class="fas fa-arrow-right"></i>
-                        </a>
+                    <h3>Preparo do Solo para Plantio</h3>
+                    <p>Como preparar corretamente o solo antes de plantar sua grama. Análise, correção e drenagem para
+                        melhores resultados.</p>
+                    <div class="dica-meta">
+                        <span class="dica-tempo">6 min leitura</span>
+                        <button class="dica-btn">Ler Mais</button>
                     </div>
                 </div>
-                <div class="dica-conteudo">
-                    <h3>Preparo Ideal do Solo</h3>
-                    <p>Aprenda a preparar o solo para receber sua grama e garantir um enraizamento perfeito e duradouro.
+            </div>
+
+            <!-- Dica 5 - Gramas -->
+            <div class="dica-card" data-categorias="gramas">
+                <div class="dica-imagem">
+                    <img src="{% static 'images/pexels-paul-groom-bristol-photog-29308830.jpg' %}" alt="Adubação"
+                        onerror="this.style.display='none'; this.parentElement.innerHTML='<div style=\'width:100%;height:180px;background:#e8f5e8;border-radius:8px;display:flex;align-items:center;justify-content:center;color:#2c7b42;\'><i class=\'fas fa-vial fa-2x\'></i></div>';">
+                </div>
+                <div class="dica-content">
+                    <span class="dica-categoria">Gramas</span>
+                    <h3>Tipos de Grama para Clima Úmido</h3>
+                    <p>Conheça as melhores variedades de grama para o clima de Manaus. Espécies resistentes à umidade e
+                        calor intenso.</p>
+                    <div class="dica-meta">
+                        <span class="dica-tempo">5 min leitura</span>
+                        <button class="dica-btn">Ler Mais</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Dica 6 - Manutenção -->
+            <div class="dica-card" data-categorias="manutencao">
+                <div class="dica-imagem">
+                    <img src="{% static 'images/7.jpg' %}" alt="Adubação"
+                        onerror="this.style.display='none'; this.parentElement.innerHTML='<div style=\'width:100%;height:180px;background:#e8f5e8;border-radius:8px;display:flex;align-items:center;justify-content:center;color:#2c7b42;\'><i class=\'fas fa-vial fa-2x\'></i></div>';">
+                </div>
+                <div class="dica-content">
+                    <span class="dica-categoria">Manutenção</span>
+                    <h3>Frequência Ideal de Regagem</h3>
+                    <p>Quantas vezes por semana regar sua grama em cada estação do ano. Evite excesso ou falta de água.
                     </p>
                     <div class="dica-meta">
-                        <span class="dica-tempo"><i class="far fa-clock"></i> 10 min leitura</span>
-                        <span class="dica-dificuldade dificil"><i class="fas fa-signal"></i> Difícil</span>
+                        <span class="dica-tempo">3 min leitura</span>
+                        <button class="dica-btn">Ler Mais</button>
                     </div>
                 </div>
-            </article>
-
-            <!-- Dica 6 -->
-            <article class="dica-card-moderno">
-                <div class="dica-imagem-container">
-                    <img src="{% static 'images/10.jpg' %}" alt="Estações" class="dica-imagem">
-                    <span class="dica-categoria">Cultivo</span>
-                    <div class="dica-overlay">
-                        <a href="#" class="dica-saiba-mais">
-                            <i class="fas fa-arrow-right"></i>
-                        </a>
-                    </div>
-                </div>
-                <div class="dica-conteudo">
-                    <h3>Cuidados por Estação</h3>
-                    <p>Guia completo dos cuidados necessários em cada estação do ano para manter seu jardim sempre
-                        exuberante.</p>
-                    <div class="dica-meta">
-                        <span class="dica-tempo"><i class="far fa-clock"></i> 12 min leitura</span>
-                        <span class="dica-dificuldade medio"><i class="fas fa-signal"></i> Médio</span>
-                    </div>
-                </div>
-            </article>
+            </div>
         </div>
     </div>
 </section>
@@ -230,8 +202,9 @@
             <h2>Precisa de Ajuda Profissional?</h2>
             <p>Nossa equipe está pronta para transformar seu espaço com expertise e cuidado</p>
             <div class="cta-dicas-buttons">
-                <a href="#" class="btn-primary-dicas">Solicitar Orçamento</a>
-                <a href="#" class="btn-secondary-dicas">Falar com Especialista</a>
+                <a href="https://wa.me/5592995234735?text=Olá! Gostaria de um orçamento" class="btn-primary-dicas"
+                    target="_blank">Solicitar Orçamento</a>
+                <!-- <a href="tel:+5592995234735" class="btn-secondary-dicas">Falar com Especialista</a> -->
             </div>
         </div>
     </div>
@@ -241,7 +214,7 @@
     /* Variáveis de cores */
     :root {
         --verde-escuro: #2c7b42;
-        --verde-claro: #3a9e5a;
+        --verde-claro: #3fb564;
         --verde-brilhante: #6fed97;
         --verde-suave: #e8f5e9;
         --branco: #ffffff;
@@ -252,15 +225,15 @@
 
     /* Hero Dicas */
     .hero-dicas {
-        background: linear-gradient(135deg, var(--verde-escuro) 0%, var(--verde-claro) 100%);
+        background: linear-gradient(135deg, var(--verde-claro) 0%, var(--verde-escuro) 100%);
         color: var(--branco);
-        padding: 120px 0 180px;
+        padding: 60px 0 120px;
         position: relative;
         overflow: hidden;
     }
 
     .hero-dicas-container {
-        max-width: 1200px;
+        max-width: 1150px;
         margin: 0 auto;
         padding: 0 2rem;
         display: grid;
@@ -364,14 +337,18 @@
         }
     }
 
+    .wave-container {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+    }
+
     .wave-transition {
-    position: absolute;
-    bottom: -1px;
-    left: 0;
-    width: 100%;
-    height: 100px;
-    display: block;
-}
+        width: 100%;
+        height: 100px;
+        display: block;
+    }
 
     /* Introdução */
     .dicas-intro {
@@ -395,175 +372,179 @@
         margin-right: auto;
     }
 
+    /* ===== FILTROS DE DICAS ===== */
     .categorias-rapidas {
         display: flex;
-        gap: 1rem;
         justify-content: center;
+        gap: 1rem;
+        margin-top: 2rem;
         flex-wrap: wrap;
     }
 
     .categoria-tag {
+        background: #f8fdf8;
+        border: 2px solid #e8f5e8;
+        color: #2c7b42;
         padding: 0.8rem 1.5rem;
-        background: var(--branco);
-        border: 2px solid var(--verde-suave);
         border-radius: 25px;
-        color: var(--texto-cinza);
-        font-weight: 500;
         cursor: pointer;
         transition: all 0.3s ease;
+        font-weight: 500;
+        font-size: 0.9rem;
+        border: none;
+        outline: none;
     }
 
-    .categoria-tag.ativa,
     .categoria-tag:hover {
-        background: var(--verde-claro);
-        border-color: var(--verde-claro);
-        color: var(--verde-escuro);
+        background: #e8f5e8;
+        transform: translateY(-2px);
     }
 
-    /* Grid de Dicas Moderno */
-    .dicas-modernas {
-        padding: 80px 0;
-        background: var(--branco);
+    .categoria-tag.ativa {
+        background: linear-gradient(135deg, #3a9e5a, #2c7b42);
+        color: white;
+        border-color: #3a9e5a;
     }
 
-    .dicas-grid-moderno {
+    /* ===== GRID DE DICAS CORRIGIDO ===== */
+    .dicas-grid {
         display: grid;
         grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
         gap: 2rem;
+        margin-top: 3rem;
     }
 
-    .dica-card-moderno {
-        background: var(--branco);
-        border-radius: 20px;
-        overflow: hidden;
-        box-shadow: 0 10px 30px rgba(44, 123, 66, 0.1);
-        border: 1px solid var(--verde-suave);
+    .dica-card {
+        background: white;
+        border-radius: 12px;
+        padding: 1.5rem;
+        box-shadow: 0 5px 20px rgba(44, 123, 66, 0.08);
+        border: 1px solid #f0f7f0;
         transition: all 0.3s ease;
-        position: relative;
+        opacity: 1;
+        transform: translateY(0);
+        display: flex;
+        flex-direction: column;
     }
 
-    .dica-card-moderno:hover {
-        transform: translateY(-10px);
-        box-shadow: 0 20px 40px rgba(44, 123, 66, 0.15);
+    .dica-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 15px 35px rgba(44, 123, 66, 0.12);
     }
 
-    .dica-imagem-container {
-        position: relative;
-        height: 250px;
-        overflow: hidden;
+    .dica-card.oculta {
+        display: none;
     }
 
+    .dica-card.animando {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    /* CORREÇÃO DAS IMAGENS - ESTILO CORRETO */
     .dica-imagem {
+        width: 100%;
+        height: 180px;
+        border-radius: 8px;
+        overflow: hidden;
+        margin-bottom: 1rem;
+        flex-shrink: 0;
+    }
+
+    .dica-imagem img {
         width: 100%;
         height: 100%;
         object-fit: cover;
+        object-position: center;
+        display: block;
         transition: transform 0.3s ease;
     }
 
-    .dica-card-moderno:hover .dica-imagem {
+    .dica-card:hover .dica-imagem img {
         transform: scale(1.05);
     }
 
+    .dica-content {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+    }
+
     .dica-categoria {
-        position: absolute;
-        top: 1rem;
-        left: 1rem;
-        background: var(--verde-claro);
-        color: var(--verde-escuro);
-        padding: 0.5rem 1rem;
-        border-radius: 20px;
+        background: #e8f5e8;
+        color: #2c7b42;
+        padding: 0.3rem 0.8rem;
+        border-radius: 15px;
         font-size: 0.8rem;
-        font-weight: 600;
-    }
-
-    .dica-overlay {
-        position: absolute;
-        top: 0;
-        left: 0;
-        width: 100%;
-        height: 100%;
-        background: rgba(44, 123, 66, 0.8);
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        opacity: 0;
-        transition: opacity 0.3s ease;
-    }
-
-    .dica-card-moderno:hover .dica-overlay {
-        opacity: 1;
-    }
-
-    .dica-saiba-mais {
-        width: 60px;
-        height: 60px;
-        background: var(--branco);
-        border-radius: 50%;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        color: var(--verde-escuro);
-        font-size: 1.2rem;
-        text-decoration: none;
-        transition: transform 0.3s ease;
-    }
-
-    .dica-saiba-mais:hover {
-        transform: scale(1.1);
-    }
-
-    .dica-conteudo {
-        padding: 2rem;
-    }
-
-    .dica-conteudo h3 {
-        font-size: 1.3rem;
-        color: var(--verde-escuro);
+        font-weight: 500;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+        display: inline-block;
         margin-bottom: 1rem;
+        align-self: flex-start;
+    }
+
+    .dica-content h3 {
+        color: #2c7b42;
+        margin: 0 0 0.5rem 0;
+        font-size: 1.2rem;
         font-weight: 600;
         line-height: 1.4;
     }
 
-    .dica-conteudo p {
-        color: var(--texto-cinza);
+    .dica-content p {
+        color: #666;
         line-height: 1.6;
         margin-bottom: 1.5rem;
+        flex: 1;
     }
 
     .dica-meta {
         display: flex;
         justify-content: space-between;
         align-items: center;
-        font-size: 0.85rem;
+        margin-top: auto;
+        padding-top: 1rem;
+        border-top: 1px solid #f0f7f0;
     }
 
     .dica-tempo {
-        color: var(--texto-cinza);
-        display: flex;
-        align-items: center;
-        gap: 0.5rem;
+        color: #7ba98b;
+        font-size: 0.9rem;
     }
 
-    .dica-dificuldade {
-        padding: 0.3rem 0.8rem;
-        border-radius: 15px;
-        font-weight: 600;
-        font-size: 0.75rem;
+    .dica-btn {
+        background: linear-gradient(135deg, #3a9e5a, #2c7b42);
+        color: white;
+        border: none;
+        padding: 0.6rem 0.7rem;
+        border-radius: 25px;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        font-weight: 500;
+        font-size: 0.9rem;
     }
 
-    .dica-dificuldade.facil {
-        background: var(--verde-suave);
-        color: var(--verde-escuro);
+    .dica-btn:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 5px 15px rgba(44, 123, 66, 0.3);
     }
 
-    .dica-dificuldade.medio {
-        background: #fff3cd;
-        color: #856404;
+    /* ===== ANIMAÇÕES ===== */
+    @keyframes fadeInUp {
+        from {
+            opacity: 0;
+            transform: translateY(20px);
+        }
+
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
     }
 
-    .dica-dificuldade.dificil {
-        background: #f8d7da;
-        color: #721c24;
+    .dica-card.mostrar {
+        animation: fadeInUp 0.5s ease forwards;
     }
 
     /* Newsletter */
@@ -599,7 +580,7 @@
 
     .newsletter-input {
         flex: 1;
-        padding: 1rem;
+        padding: 0.3rem;
         border: 2px solid var(--verde-suave);
         border-radius: 25px;
         outline: none;
@@ -612,9 +593,9 @@
 
     .newsletter-btn {
         background: var(--verde-claro);
-        color: var(--verde-escuro);
+        color: var(--branco);
         border: none;
-        padding: 1rem 2rem;
+        padding: 0.8rem 1rem;
         border-radius: 25px;
         font-weight: 600;
         cursor: pointer;
@@ -623,14 +604,14 @@
 
     .newsletter-btn:hover {
         background: var(--verde-escuro);
-        color: var(--branco);
+        transform: translateY(-2px);
     }
 
     /* CTA Dicas */
     .cta-dicas {
-        background: linear-gradient(135deg, var(--verde-escuro), var(--verde-claro));
+        background: linear-gradient(135deg, var(--verde-claro));
         color: var(--branco);
-        padding: 80px 0;
+        padding: 60px 50px;
         text-align: center;
     }
 
@@ -656,27 +637,30 @@
     .btn-primary-dicas {
         background: var(--branco);
         color: var(--verde-escuro);
-        padding: 15px 30px;
+        padding: 10px 10px;
         border-radius: 25px;
         text-decoration: none;
         font-weight: 600;
         transition: all 0.3s ease;
+        display: inline-block;
     }
 
     .btn-primary-dicas:hover {
         transform: translateY(-2px);
-        box-shadow: 0 10px 25px rgba(255, 255, 255, 0.3);
+        box-shadow: 0 10px 25px rgba(198, 207, 201, 0.931);
+        color: var(--verde-escuro);
     }
 
     .btn-secondary-dicas {
         background: transparent;
         color: var(--branco);
-        padding: 15px 30px;
+        padding: 15px 8px;
         border-radius: 25px;
         text-decoration: none;
         font-weight: 600;
         border: 2px solid var(--branco);
         transition: all 0.3s ease;
+        display: inline-block;
     }
 
     .btn-secondary-dicas:hover {
@@ -684,23 +668,59 @@
         color: var(--verde-escuro);
     }
 
-    /* Responsividade */
+    /* ===== RESPONSIVIDADE ===== */
     @media (max-width: 768px) {
         .hero-dicas-container {
             grid-template-columns: 1fr;
             text-align: center;
+            gap: 2rem;
         }
 
         .hero-dicas-title {
             font-size: 2.5rem;
         }
 
-        .hero-stats {
-            justify-content: center;
+        .hero-dicas-subtitle {
+            font-size: 1.1rem;
         }
 
-        .dicas-grid-moderno {
+        .hero-stats {
+            justify-content: center;
+            gap: 2rem;
+        }
+
+        .stat-number {
+            font-size: 2rem;
+        }
+
+        .floating-icon {
+            padding: 1rem;
+        }
+
+        .floating-icon i {
+            font-size: 1.5rem;
+        }
+
+        .categorias-rapidas {
+            gap: 0.5rem;
+        }
+
+        .categoria-tag {
+            padding: 0.6rem 1rem;
+            font-size: 0.8rem;
+        }
+
+        .dicas-grid {
             grid-template-columns: 1fr;
+            gap: 1.5rem;
+        }
+
+        .dica-card {
+            padding: 1rem;
+        }
+
+        .dica-imagem {
+            height: 150px;
         }
 
         .newsletter-form {
@@ -715,10 +735,83 @@
         .btn-primary-dicas,
         .btn-secondary-dicas {
             width: 200px;
+            text-align: center;
+        }
+
+        .intro-content h2 {
+            font-size: 2rem;
+        }
+
+        .intro-desc {
+            font-size: 1rem;
+        }
+    }
+
+    @media (max-width: 480px) {
+        .hero-dicas-title {
+            font-size: 2rem;
+        }
+
+        .hero-stats {
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .floating-icon {
+            position: relative;
+            margin: 0.5rem;
+            animation: none;
+        }
+
+        .hero-dicas-visual {
+            height: auto;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .icon-1,
+        .icon-2,
+        .icon-3 {
+            position: relative;
+            top: auto;
+            left: auto;
+            right: auto;
+            bottom: auto;
+            transform: none;
+            margin: 0.5rem;
         }
     }
 </style>
 
+<script>
+    // VERSÃO SIMPLES E DIRETA
+    document.addEventListener('DOMContentLoaded', function () {
+        const filtros = document.querySelectorAll('.categoria-tag');
+        const cards = document.querySelectorAll('.dica-card');
+
+        filtros.forEach(filtro => {
+            filtro.addEventListener('click', function () {
+                // Ativa o botão clicado
+                filtros.forEach(f => f.classList.remove('ativa'));
+                this.classList.add('ativa');
+
+                const categoria = this.getAttribute('data-categoria');
+
+                // Filtra os cards
+                cards.forEach(card => {
+                    const cardCategorias = card.getAttribute('data-categorias');
+
+                    if (categoria === 'todas' || cardCategorias.includes(categoria)) {
+                        card.style.display = 'flex';
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+            });
+        });
+    });
+</script>
 <!-- Font Awesome -->
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 {% endblock %}

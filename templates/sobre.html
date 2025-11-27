@@ -195,9 +195,9 @@
 
     /* Hero Moderno */
     .hero-moderno {
-        background: linear-gradient(135deg, var(--verde-escuro) 0%, var(--verde-claro) 100%);
+        background: linear-gradient(135deg, var(--verde-claro) 0%, var(--verde-escuro) 100%);
         color: var(--branco);
-        padding: 120px 0 180px;
+        padding: 60px 0 120px;
         position: relative;
         overflow: hidden;
     }
@@ -558,9 +558,9 @@
 
     /* CTA Final */
     .cta-final {
-        background: linear-gradient(135deg, var(--verde-escuro), var(--verde-claro));
+        background: linear-gradient(135deg, var(--verde-claro));
         color: var(--branco);
-        padding: 80px 0;
+        padding: 60px 50px;
         text-align: center;
     }
 
@@ -583,20 +583,21 @@
         flex-wrap: wrap;
     }
 
-    .btn-primary {
-        background: var(--branco);
-        color: var(--verde-escuro);
-        padding: 15px 30px;
-        border-radius: 25px;
-        text-decoration: none;
-        font-weight: 600;
-        transition: all 0.3s ease;
-    }
+   .btn-primary {
+    background: var(--branco);
+    color: var(--verde-escuro);
+    padding: 10px 10px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
 
-    .btn-primary:hover {
-        transform: translateY(-2px);
-        box-shadow: 0 10px 25px rgba(255, 255, 255, 0.3);
-    }
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(15, 54, 29, 0.815);
+    color: var(--verde-escuro) !important; /* Força a cor no hover */
+}
 
     .btn-secondary {
         background: transparent;
